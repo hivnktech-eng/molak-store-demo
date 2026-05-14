@@ -1,0 +1,54 @@
+.vintage-select-wrapper {
+  position: relative;
+  min-width: 200px;
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+.vintage-select-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 2px solid var(--border-color);
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: border-color var(--transition-normal);
+}
+
+.vintage-select-display:hover, .vintage-select-display.open {
+  border-bottom-color: var(--text-primary);
+}
+
+.vintage-select-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  background-color: var(--bg-primary);
+  z-index: 50;
+  padding: 0 !important;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.vintage-select-option {
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.vintage-select-option:last-child {
+  border-bottom: none;
+}
+
+.vintage-select-option:hover {
+  background-color: var(--bg-secondary);
+}
+
+.vintage-select-option.selected {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+}

@@ -1,0 +1,44 @@
+.product-spread-image {
+  position: relative;
+}
+
+.size-btn {
+  flex: 1;
+  padding: 0.8rem;
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.size-btn:hover, .size-btn.active {
+  background-color: var(--text-primary);
+  color: var(--bg-primary);
+  border-color: var(--text-primary);
+}
+
+.size-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(26, 24, 20, 0.8);
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.py-sm {
+  padding-top: var(--space-sm);
+  padding-bottom: var(--space-sm);
+}
+
+@media (max-width: 900px) {
+  .product-spread {
+    flex-direction: column;
+  }
+}

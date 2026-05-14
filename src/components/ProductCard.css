@@ -1,0 +1,43 @@
+.editorial-product-card {
+  transition: transform var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-product-card:hover {
+  transform: translateY(-5px);
+}
+
+.editorial-product-card .vintage-card {
+  background-color: var(--bg-primary);
+}
+
+.editorial-product-card .vintage-card:hover {
+  background-color: var(--bg-secondary);
+}
+
+.product-category {
+  color: var(--text-secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+.text-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: color var(--transition-fast);
+}
+
+.text-btn:hover {
+  color: var(--accent-primary) !important;
+}
+
+.product-title a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.product-title a:hover {
+  color: var(--text-secondary);
+}
